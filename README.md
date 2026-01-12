@@ -104,3 +104,7 @@ AI health trend prediction dashboard
 ✔ Scalable for global humanitarian use
 
 ✔ Matches Hackathon Problem Statement #4 perfectly
+## Problem Statement
+This project addresses **Hackathon Problem Statement #4**:
+**How can technology enable rapid deployment of medical care, mental health support, and public health interventions during health emergencies and epidemics?**
+
